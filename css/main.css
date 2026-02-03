@@ -1,0 +1,42 @@
+/* * {
+  margin: 0;
+  padding: 0;
+} */
+
+.content {
+    max-width: 600px;
+    margin: 50px auto;
+}
+
+table {
+  width: 100%;
+  border: 1px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+th.sortable {
+    cursor: ns-resize
+}
+
+.book button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+}
+
+form {
+  min-width: 600px;
+}
+
+.favorite-filter {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.gold {
+    color: gold;
+}

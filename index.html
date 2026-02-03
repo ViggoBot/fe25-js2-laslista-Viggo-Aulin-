@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Readinglist</title>
+    <link rel="stylesheet" href="css/main.css" />
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="content">
+      <form action="/sok-resultat" method="GET">
+        <label for="book-search">Add Book:</label>
+        <input
+          type="text"
+          id="book-title"
+          name="title"
+          placeholder="book title"
+        />
+
+        <input
+          type="text"
+          id="book-author"
+          name="author"
+          placeholder="author"
+        />
+        <label>
+          <input
+            type="checkbox"
+            id="book-favorite"
+            name="favorite"
+            label="favorite"
+            title="favorite"
+          />
+          Favorite</label
+        >
+        <button id="add" type="submit">add</button>
+      </form>
+
+      <div class="favorite-filter">
+        <label>
+          <input
+            type="checkbox"
+            id="filter-favorites"
+            name="favorite"
+            label="show favorites"
+            title="show favorites"
+          />
+          Show favorites</label
+        >
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th class="sortable" data-column="title">Title</th>
+            <th class="sortable" data-column="author">Author</th>
+            <th class="sortable" data-column="ts">Timestamp</th>
+            <th>Favorite</th>
+            <th>Remove</th>
+          </tr>
+        </thead>
+        <tbody id="books"></tbody>
+      </table>
+    </div>
+    <!-- Insert this script at the bottom of the HTML, but before you use any Firebase services -->
+    <script type="module" src="js/main.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
